@@ -3,9 +3,9 @@
   <img alt="Yehia Salem, full-stack and AI engineer. A data pipeline: raw data, clean, compute, LLM writes, guard, ship." src="banner-light.svg" width="100%">
 </picture>
 
-I'm a full-stack engineer on the AI team at **Xyris Digital Solutions**, building data-heavy products across healthcare, insurance and retail: APIs and background workers, React front ends, and AI features that people can trust with real numbers. One of my biggest projects is an RCM platform that audits over 100,000 insurance records a day.
+**Full-stack and AI Software Engineer specializing in data-heavy software.** I'm on the AI team at **Xyris Digital Solutions**. From healthcare and insurance to restaurant operations, I build the whole product: APIs and background workers, React front ends, and AI features that people can trust with real numbers.
 
-**[Portfolio](https://claude.ai/artifact/PXmhUbGiEjKFBVFeQWNUCa)** · **[LinkedIn](https://www.linkedin.com/in/yehia-salem-49b94a2aa)** · **[Email](mailto:yehia.asalem@gmail.com)** · **[WhatsApp](https://wa.me/201154879501)** · Alexandria, Egypt, open to relocation
+**[Portfolio](https://yehiasalem03.github.io)** · **[LinkedIn](https://www.linkedin.com/in/yehia-salem-49b94a2aa)** · **[Email](mailto:yehia.asalem@gmail.com)** · **[WhatsApp](https://wa.me/201154879501)** · Alexandria, Egypt, open to relocation
 
 ---
 
@@ -20,13 +20,13 @@ I'm a full-stack engineer on the AI team at **Xyris Digital Solutions**, buildin
 
 ### Selected work
 
-Most of my production work lives in private company repositories, so here is what each one is and what I did. The [portfolio](https://claude.ai/artifact/PXmhUbGiEjKFBVFeQWNUCa) has the details and a full case study.
+Most of my production work lives in private company repositories, so here is what each one is and what I did. The [portfolio](https://yehiasalem03.github.io) has the details and a full case study.
 
 - **Healthcare RCM platform** · multi-tenant claims auditing, 200+ endpoints, 100K+ records a day. Cut claim-batch analysis from **10+ minutes to under 1.5** with TaskIQ/RabbitMQ workers, in-memory indexes and chunked writes, with a parity check proving every finding stayed identical.
 - **Medical underwriting platform** · co-built from v1: FastAPI with Celery workers, OCR and LLM document checks, and AI dashboards with tool calling. Cut Arabic OCR errors by **22%**.
 - **Claims Analysis** · AI analytics for insurance brokers. Built secure per-person share links with email codes, and a one-command setup for each broker's deployment.
-- **Smart Waitlist** · waitlist and head-office dashboard for a five-branch restaurant group. AI summaries that can't invent numbers: the model cites server figures by id and a validator rejects any digit it types.
-- **LaunchPad** · graduation project, an AI career platform. I built the CV Analyzer and Job Matcher: code-computed scores, verbatim evidence, and hybrid matching with embeddings and a cross-encoder.
+- **Smart Waitlist** · built from scratch in Next.js/TypeScript for a five-branch restaurant group: guest kiosk, live tracking, host dashboard, Odoo POS connector and head-office forecasts. AI summaries that can't invent numbers: the model cites server figures by id and a validator rejects any digit it types.
+- **LaunchPad** · graduation project, an AI career platform on its way to production. Built a microservices backend (ASP.NET Core Clean Architecture plus Python/FastAPI AI services, React/TypeScript front end) and the CV Analyzer and Job Matcher: code-computed scores, verbatim evidence, and hybrid matching with embeddings.
 - **Football scouting app** · building in public now with NestJS, Next.js and an xG model in Python.
 
 ### Stack
