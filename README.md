@@ -27,7 +27,7 @@ Most of my production work lives in private company repositories, so here is wha
 - **Claims Analysis** · AI analytics for insurance brokers. Built secure per-person share links with email codes, and a one-command setup for each broker's deployment.
 - **Smart Waitlist** · built from scratch in Next.js/TypeScript for a five-branch restaurant group: guest kiosk, live tracking, host dashboard, Odoo POS connector and head-office forecasts. AI summaries that can't invent numbers: the model cites server figures by id and a validator rejects any digit it types.
 - **LaunchPad** · graduation project, an AI career platform on its way to production. Built a microservices backend (ASP.NET Core Clean Architecture plus Python/FastAPI AI services, React/TypeScript front end) and the CV Analyzer and Job Matcher: code-computed scores, verbatim evidence, and hybrid matching with embeddings.
-- **Football scouting app** · building in public now with NestJS, Next.js and an xG model in Python.
+- **[ScoutLens](https://github.com/YehiaSalem03/ScoutLens)** · open-source football scouting app: NestJS, Next.js, DuckDB and an xG model in Python, with an AI assistant that can't invent numbers.
 
 ### Stack
 
